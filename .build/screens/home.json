@@ -1,0 +1,16 @@
+{
+  "backgroundColor": "#0fda0f",
+  "body": {
+    "child": {
+      "data": "Hello Diaa",
+      "style": {
+        "type": "custom",
+        "color": "#000000",
+        "fontSize": 24.0
+      },
+      "type": "text"
+    },
+    "type": "center"
+  },
+  "type": "scaffold"
+}
