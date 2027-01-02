@@ -3,8 +3,8 @@
   "version": 1,
   "themes": {
     "light": {
-      "primary": "#FFFFFF",
-      "page": "#0C0319",
+      "primary": "#0C0319",
+      "page": "#FFFFFF",
       "firstLevel": "#0C0319",
       "secondLevel": "#F2EAFC",
       "thirdLevel": "#E5D6FA",
@@ -38,8 +38,8 @@
       "cardColor": "#FEFDFF"
     },
     "dark": {
-      "primary": "#0E031A",
-      "page": "#FFFFFF",
+      "primary": "#FFFFFF",
+      "page": "#0E031A",
       "firstLevel": "#FFFFFF",
       "secondLevel": "#24094A",
       "thirdLevel": "#300C62",
