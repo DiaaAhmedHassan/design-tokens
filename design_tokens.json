@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "version": 1,
+  "themes": {
+    "light": {
+      "primary": "#FFFFFF",
+      "page": "#0C0319",
+      "firstLevel": "#0C0319",
+      "secondLevel": "#F2EAFC",
+      "thirdLevel": "#E5D6FA",
+      "words": "#24094A",
+      "mutedWords": "#4E4667",
+      "emphasisedWords": "#6C1CDD",
+      "lines": "#9559EA",
+      "linesOnPointer": "#6C1CDD",
+      "softLines": "#24094A1A",
+      "buttonMiddle": "#6019C5",
+      "buttonEdge": "#481394",
+      "buttonWords": "#F2EAFC",
+      "onPointerAccent": "#E43C5D",
+      "transparent": "#00000000",
+      "devisionText": "#24094A",
+      "marketPlacePrimary": "#E7F5FF",
+      "marketPlaceSecondary": "#8DD8FF",
+      "academyPrimary": "#E8EDFF",
+      "academySecondary": "#1234DE",
+      "talentsPrimary": "#F0EAFF",
+      "talentsSecondary": "#6019C5",
+      "solutionsPrimary": "#E7FCF8",
+      "soltuionsSecondary": "#8AF8E7",
+      "servicesPrimary": "#ECF8E7",
+      "servicesSecondary": "#25450E",
+      "communityPrimary": "#FDEAFE",
+      "communitySecondary": "#A31FA9",
+      "popularBackground": "#FEFDFF",
+      "popularPrimary": "#E6EAFF",
+      "popularSecondary": "#1234DE",
+      "cardColor": "#FEFDFF"
+    },
+    "dark": {
+      "primary": "#0E031A",
+      "page": "#FFFFFF",
+      "firstLevel": "#FFFFFF",
+      "secondLevel": "#24094A",
+      "thirdLevel": "#300C62",
+      "words": "#F2EAFC",
+      "mutedWords": "#AAA0BA",
+      "emphasisedWords": "#A273FF",
+      "lines": "#B083EF",
+      "linesOnPointer": "#D7C1F7",
+      "softLines": "#E5D6FA1A",
+      "buttonMiddle": "#FFFFFF",
+      "buttonEdge": "#D7C1F7",
+      "buttonWords": "#5416AC",
+      "onPointerAccent": "#FFC43F",
+      "transparent": "#00000000",
+      "marketPlacePrimary": "#271F4D",
+      "marketPlaceSecondary": "#1234DE",
+      "devisionText": "#F2EAFC",
+      "academyPrimary": "#271F4D",
+      "academySecondary": "#6989FF",
+      "talentsPrimary": "#2E1C4D",
+      "talentsSecondary": "#A273FF",
+      "solutionsPrimary": "#242F47",
+      "soltuionsSecondary": "#00F3CD",
+      "servicesPrimary": "#292C37",
+      "servicesSecondary": "#7DD73D",
+      "communityPrimary": "#391C4C",
+      "communitySecondary": "#F170F6",
+      "popularBackground": "#1C0F30",
+      "popularPrimary": "#282252",
+      "popularSecondary": "#6989FF",
+      "cardColor": "#1D0D33"
+    }
+  },
+  "typography": {
+    "hugeLargeTitle": {
+      "size": 38,
+      "weight": 900
+    },
+    "largeTitle": {
+      "size": 32,
+      "weight": 900
+    },
+    "mediumTitle": {
+      "size": 24,
+      "weight": 900
+    },
+    "smallMediumTitle": {
+      "size": 20,
+      "weight": 700
+    },
+    "title": {
+      "size": 18,
+      "weight": 700
+    },
+    "smallTitle": {
+      "size": 14,
+      "weight": 700
+    },
+    "body": {
+      "size": 16,
+      "weight": 400,
+      "height": 1.45
+    },
+    "secondary": {
+      "size": 14,
+      "weight": 400
+    }
+  }
+}
